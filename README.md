@@ -6,7 +6,7 @@ An AI-powered assistant for digital education with voice Q&A, video summarizatio
 ## Tech Stack
 - **Frontend:** React.js
 - **Backend:** Flask (Python)
-- **AI APIs:** OpenAI GPT, Whisper
+- **AI APIs:** NVIDIA API, Whisper
 - **Text-to-Speech:** gTTS/pyttsx3
 - **Audio Extraction:** FFMPEG
 - **PDF Extraction:** PDFPlumber
